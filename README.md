@@ -148,3 +148,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: test(vault): test decryption failure on corrupted payload string -->
 <!-- commit-log: docs(architecture): document AES-GCM PBKDF2 key derivation parameters -->
 <!-- commit-log: refactor(editor): adjust lucidity and sleep quality slider intervals -->
+<!-- commit-log: perf(canvas): clamp procedural canvas seed calculation to 32-bit range -->

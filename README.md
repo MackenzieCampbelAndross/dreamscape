@@ -155,3 +155,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compiler warnings under strict mode -->
 <!-- commit-log: feat(analytics): add top recurring symbol category badge indicators -->
 <!-- commit-log: test(integration): verify full decrypt flow within journal entry lifecycle -->
+<!-- commit-log: docs(readme): add screenshot preview guidelines and usage instructions -->

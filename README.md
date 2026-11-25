@@ -138,3 +138,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(editor): ensure tag array trimming prevents whitespace duplicates -->
 <!-- commit-log: feat(prompts): expand lighting styles for euphoric and mystical moods -->
 <!-- commit-log: test(analyzer): verify multiple archetypes identified in complex narratives -->
+<!-- commit-log: style(cards): add hover scale transition and purple border glow -->

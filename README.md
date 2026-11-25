@@ -139,3 +139,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: feat(prompts): expand lighting styles for euphoric and mystical moods -->
 <!-- commit-log: test(analyzer): verify multiple archetypes identified in complex narratives -->
 <!-- commit-log: style(cards): add hover scale transition and purple border glow -->
+<!-- commit-log: fix(vault): handle empty passcode submission gracefully with error prompt -->

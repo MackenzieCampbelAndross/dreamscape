@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(vault): handle empty passcode submission gracefully with error prompt -->
 <!-- commit-log: refactor(types): ensure strict LucidityLevel typing in entry creation -->
 <!-- commit-log: perf(store): optimize search query filter against symbols and tags -->
+<!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->

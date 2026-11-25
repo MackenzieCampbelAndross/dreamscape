@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(types): ensure strict LucidityLevel typing in entry creation -->
 <!-- commit-log: perf(store): optimize search query filter against symbols and tags -->
 <!-- commit-log: chore(deps): audit production bundle size and tree-shaking efficacy -->
+<!-- commit-log: style(analytics): refine KPI card border accents and typography -->

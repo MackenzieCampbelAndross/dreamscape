@@ -146,3 +146,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(analytics): refine KPI card border accents and typography -->
 <!-- commit-log: feat(store): add support for custom user-defined dream tags -->
 <!-- commit-log: test(vault): test decryption failure on corrupted payload string -->
+<!-- commit-log: docs(architecture): document AES-GCM PBKDF2 key derivation parameters -->
